@@ -16,13 +16,13 @@
 使用 [Vercel Skills CLI](https://www.skills.sh/docs/cli) 安裝：
 
 ```bash
-npx skills add MO7YW4NG/research-award-coach -g
+npx skills add MO7YW4NG/research-award-coach --skill research-award-coach -g
 ```
 
 或安裝於單一專案：
 
 ```bash
-npx skills add MO7YW4NG/research-award-coach
+npx skills add MO7YW4NG/research-award-coach --skill research-award-coach
 ```
 
 ## 使用
@@ -43,7 +43,7 @@ npx skills add MO7YW4NG/research-award-coach
 也可以直接查詢公開得獎名單：
 
 ```bash
-python scripts/find_examples.py "機器學習" --discipline "工程技術" --limit 5
+python skills/research-award-coach/scripts/find_examples.py "機器學習" --discipline "工程技術" --limit 5
 ```
 
 腳本只使用 Python 標準函式庫。
@@ -51,11 +51,12 @@ python scripts/find_examples.py "機器學習" --discipline "工程技術" --lim
 ## 結構
 
 ```text
-SKILL.md          Skill 工作流程
-references/       跨領域、領域與專長建議
-assets/           公開得獎名單
-scripts/          案例查詢與 smoke test
-agents/           Codex 顯示資訊
+skills/research-award-coach/
+  SKILL.md          Skill 工作流程
+  references/       跨領域、領域與專長建議
+  assets/           公開得獎名單
+  scripts/          案例查詢與 smoke test
+  agents/           Codex 顯示資訊
 ```
 
 ## 資料範圍與限制
