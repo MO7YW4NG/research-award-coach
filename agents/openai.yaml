@@ -1,0 +1,4 @@
+interface:
+  display_name: "NSTC Research Award Coach"
+  short_description: "Coach NSTC research planning and writing"
+  default_prompt: "Use $research-award-coach to review my NSTC undergraduate research proposal and suggest evidence-based improvements."
