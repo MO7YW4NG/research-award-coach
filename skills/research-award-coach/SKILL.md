@@ -16,7 +16,7 @@ description: Coach students planning, drafting, or revising Taiwan NSTC undergra
 ## Workflow
 
 1. 確認學生目前處於構想、計畫書、執行中或成果報告階段，並取得研究主題或草稿。
-2. 判定最接近的領域：人文社會、工程技術、數理科學、生命科學或科學教育。無法判定時先讀 `references/_overview.md`。
+2. 判定最接近的領域：人文社會、工程技術、數理科學或生命科學（科教研究屬人文社會之下的專長）。無法判定時先讀 `references/_overview.md`。
 3. 讀取 `references/<領域>.md`。若已知專長且 `references/<領域>/<專長>.md` 存在，再讀該檔；不存在時只使用領域檔，不硬套其他專長。
 4. 需要實例時，在本 Skill 根目錄執行：
 
